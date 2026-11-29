@@ -1,7 +1,7 @@
 /* sw.js – service worker: aplikace funguje offline.
    Strategie: stejný původ = „cache first + obnova na pozadí“, vše ostatní (mapové dlaždice,
    routing, Firebase) jde přímo na síť. Při změně souborů ZVYŠ VERSION, ať si zařízení stáhnou novou verzi. */
-const VERSION = 'v26';
+const VERSION = 'v27';
 const CACHE = `cipisek-${VERSION}`;
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
@@ -50,6 +50,19 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+
+  // slevy: vždy nejdřív síť (a bez HTTP cache), offline se vezme poslední uložená verze
+  if (url.pathname.endsWith('/data/deals.json')) {
+    e.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      try {
+        const res = await fetch(url.pathname, { cache: 'no-cache' });
+        if (res.ok) { cache.put(url.pathname, res.clone()); return res; }
+      } catch { /* offline */ }
+      return (await cache.match(url.pathname, { ignoreSearch: true })) || new Response('{}', { status: 503 });
+    })());
+    return;
+  }
 
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
