@@ -138,11 +138,13 @@ export function openDay(date, redraw) {
         <div class="dphotos" id="dPh"></div>
         <div class="pp-btns">
           <button type="button" class="btn ghost" data-cam>${icon('camera', 18)} Vyfotit</button>
-          <button type="button" class="btn ghost" data-gal>${icon('image', 18)} Z galerie</button>
+          <button type="button" class="btn ghost" data-gal>${icon('image', 18)} Galerie</button>
+          <button type="button" class="btn ghost" data-vid>${icon('video', 18)} Video</button>
         </div>
         <input type="file" accept="image/*" capture="environment" id="fCam" hidden>
-        <input type="file" accept="image/*" id="fGal" multiple hidden>
-        <p class="muted small" id="ppStat">Až ${MAX_PHOTOS} fotek, zmenší se samy.</p></div>
+        <input type="file" accept="image/*,video/*" id="fGal" multiple hidden>
+        <input type="file" accept="video/*" capture="environment" id="fVid" hidden>
+        <p class="muted small" id="ppStat">Až ${MAX_PHOTOS} fotek nebo videí. Fotky se zmenší samy, video zůstane jen v tomhle telefonu.</p></div>
       <button class="btn primary block" type="submit">Uložit</button>
       ${ex ? html`<button class="btn danger-ghost block" type="button" data-del>${icon('trash', 18)} Smazat zápis dne</button>` : ''}
     </form>`,
@@ -158,7 +160,7 @@ export function openDay(date, redraw) {
       wrap.className = 'dph';
       const img = document.createElement('img');
       img.alt = '';
-      if (added.has(pid)) { const u = URL.createObjectURL(added.get(pid).img); urls.push(u); img.src = u; img.onclick = () => openLightbox([{ url: u, title: fmtDate(date), sub: 'Nová fotka' }]); }
+      if (added.has(pid)) { const u = URL.createObjectURL(added.get(pid).img); urls.push(u); img.src = u; img.onclick = () => openLightbox([{ url: u, video: added.get(pid).video ? URL.createObjectURL(added.get(pid).video) : null, title: fmtDate(date), sub: 'Nové' }]); }
       else { const u = await photodb.photoUrl(pid, 'thumb'); if (u) { img.src = u; img.onclick = () => openLightbox(kept.map((id) => ({ id, title: fmtDate(date), sub: ageText(meta.birthDate, date) })), kept.indexOf(pid)); } else sync.ensurePhoto(pid); }
       img.classList.add('zoomable');
       const x = document.createElement('button');
@@ -178,19 +180,21 @@ export function openDay(date, redraw) {
     const room = MAX_PHOTOS - kept.length - added.size;
     const list = [...files].slice(0, Math.max(0, room));
     if (!list.length) { stat.textContent = `Maximum je ${MAX_PHOTOS} fotek.`; return; }
-    stat.textContent = 'Zmenšuji fotky…';
+    stat.textContent = 'Zpracovávám…';
     const btn = form.querySelector('[type=submit]');
     btn.disabled = true;
     for (const f of list) {
       try { added.set(`${id}_${uid()}`, await photodb.compress(f)); }
-      catch (err) { console.error(err); stat.textContent = 'Některou fotku se nepodařilo zpracovat.'; }
+      catch (err) { console.error(err); stat.textContent = err?.message?.includes('moc velké') ? err.message : 'Některý soubor se nepodařilo zpracovat.'; }
     }
     btn.disabled = false;
-    if (stat.textContent === 'Zmenšuji fotky…') stat.textContent = 'Hotovo.';
+    if (stat.textContent === 'Zpracovávám…') stat.textContent = 'Hotovo.';
     paintPhotos();
   };
   s.$('[data-cam]').onclick = () => s.$('#fCam').click();
   s.$('[data-gal]').onclick = () => s.$('#fGal').click();
+  s.$('[data-vid]').onclick = () => s.$('#fVid').click();
+  s.$('#fVid').onchange = (e) => { addFiles(e.target.files); e.target.value = ''; };
   s.$('#fCam').onchange = (e) => { addFiles(e.target.files); e.target.value = ''; };
   s.$('#fGal').onchange = (e) => { addFiles(e.target.files); e.target.value = ''; };
 
@@ -204,7 +208,7 @@ export function openDay(date, redraw) {
   form.onsubmit = async (e) => {
     e.preventDefault();
     const f = readForm(form);
-    try { for (const [pid, p] of added) await photodb.savePhoto(pid, p.img, p.thumb); }
+    try { for (const [pid, p] of added) await photodb.savePhoto(pid, p.img, p.thumb, p.video); }
     catch (err) { console.error(err); toast('Fotky se nepodařilo uložit (málo místa?).'); return; }
     const removed = photosOf(ex).filter((p) => !kept.includes(p));
     removed.forEach((p) => photodb.removePhoto(p).catch(() => {}));

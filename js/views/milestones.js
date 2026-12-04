@@ -68,8 +68,8 @@ function sheet(existing, presetTitle, redraw) {
     e.preventDefault();
     const f = readForm(form);
     const id = existing?.id || uid();
-    try { if (pick.pending) await photodb.savePhoto(id, pick.pending.img, pick.pending.thumb); }
-    catch (err) { console.error(err); toast('Fotku se nepodařilo uložit (málo místa?).'); return; }
+    try { if (pick.pending) await photodb.savePhoto(id, pick.pending.img, pick.pending.thumb, pick.pending.video); }
+    catch (err) { console.error(err); toast('Fotku nebo video se nepodařilo uložit (málo místa?).'); return; }
     store.put('milestones', { id, title: f.title.trim(), date: f.date, note: f.note.trim(), hasPhoto: !!pick.pending || !!existing?.hasPhoto });
     if (pick.pending) sync.pushPhoto(id).catch(() => {});
     s.close();
