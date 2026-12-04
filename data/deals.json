@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:17:40+01:00",
+  "updated": "2026-12-04T07:08:33+01:00",
   "source": "Kupi.cz",
   "note": "Orientační ceny z letáků. Platnost a cenu vždy ověř v obchodě.",
   "cats": [
@@ -77,7 +77,6 @@
           "price": 169.9,
           "was": 189.9,
           "unit": "283,17 Kč/kg",
-          "from": "2026-12-04",
           "to": "2026-12-06"
         },
         {
