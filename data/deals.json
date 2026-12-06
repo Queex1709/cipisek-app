@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:08:33+01:00",
+  "updated": "2026-12-06T15:31:58+01:00",
   "source": "Kupi.cz",
   "note": "Orientační ceny z letáků. Platnost a cenu vždy ověř v obchodě.",
   "cats": [
@@ -17,6 +17,15 @@
           "was": 109.9,
           "unit": "79,90 Kč/kg",
           "to": "2026-12-06"
+        },
+        {
+          "name": "Kuřecí medailonky Dobré maso",
+          "pack": "0,5 kg",
+          "store": "Penny Market",
+          "price": 99.9,
+          "unit": "199,80 Kč/kg",
+          "from": "2026-12-14",
+          "to": "2026-12-15"
         },
         {
           "name": "Kuřecí trhané maso sous vide Krahulík",
@@ -52,6 +61,15 @@
       "emoji": "🥩",
       "q": "hovězí maso",
       "items": [
+        {
+          "name": "Hovězí mleté maso",
+          "pack": "0,7 kg",
+          "store": "Lidl",
+          "price": 149.9,
+          "unit": "214,14 Kč/kg",
+          "from": "2026-12-10",
+          "to": "2026-12-13"
+        },
         {
           "name": "Hovězí mleté maso K-Mistři od Fochu z Modletic",
           "pack": "0,4 kg",
@@ -89,6 +107,15 @@
           "to": "2026-12-08"
         },
         {
+          "name": "Hovězí zadní Dobré maso",
+          "pack": "1 kg",
+          "store": "Penny Market",
+          "price": 299.9,
+          "unit": "299,90 Kč/kg",
+          "from": "2026-12-11",
+          "to": "2026-12-13"
+        },
+        {
           "name": "Mělněné hovězí maso Vocílka",
           "pack": "0,3 kg",
           "store": "BILLA",
@@ -104,15 +131,6 @@
       "emoji": "🐖",
       "q": "vepřové maso",
       "items": [
-        {
-          "name": "Maso mělněné vepřové",
-          "pack": "0,5 kg",
-          "store": "BILLA",
-          "price": 39.9,
-          "was": 79.9,
-          "unit": "79,80 Kč/kg",
-          "to": "2026-12-08"
-        },
         {
           "name": "Maso mleté vepřové",
           "pack": "1 kg",
@@ -143,6 +161,15 @@
           "club": true
         },
         {
+          "name": "Vepřové maso na guláš",
+          "pack": "1 kg",
+          "store": "Lidl",
+          "price": 129.9,
+          "unit": "129,90 Kč/kg",
+          "from": "2026-12-07",
+          "to": "2026-12-09"
+        },
+        {
           "name": "Maso vepřové od sedláka Švéda",
           "pack": "420 g",
           "store": "BILLA",
@@ -158,6 +185,15 @@
           "price": 469.28,
           "unit": "469,28 Kč/kg",
           "to": "2026-12-15"
+        },
+        {
+          "name": "Maso mělněné vepřové",
+          "pack": "0,5 kg",
+          "store": "BILLA",
+          "price": 39.9,
+          "was": 79.9,
+          "unit": "79,80 Kč/kg",
+          "to": "2026-12-08"
         }
       ]
     },
