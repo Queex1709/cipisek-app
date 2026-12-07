@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:31:58+01:00",
+  "updated": "2026-12-07T18:16:13+01:00",
   "source": "Kupi.cz",
   "note": "Orientační ceny z letáků. Platnost a cenu vždy ověř v obchodě.",
   "cats": [
@@ -9,15 +9,6 @@
       "emoji": "🍗",
       "q": "kuřecí maso",
       "items": [
-        {
-          "name": "Kuřecí stehna Dobré maso",
-          "pack": "1 kg",
-          "store": "Penny Market",
-          "price": 79.9,
-          "was": 109.9,
-          "unit": "79,90 Kč/kg",
-          "to": "2026-12-06"
-        },
         {
           "name": "Kuřecí medailonky Dobré maso",
           "pack": "0,5 kg",
@@ -89,15 +80,6 @@
           "to": "2026-12-15"
         },
         {
-          "name": "Hovězí maso na guláš Dobré maso",
-          "pack": "0,6 kg",
-          "store": "Penny Market",
-          "price": 169.9,
-          "was": 189.9,
-          "unit": "283,17 Kč/kg",
-          "to": "2026-12-06"
-        },
-        {
           "name": "Hovězí maso na guláš Vocílka",
           "pack": "0,4 kg",
           "store": "BILLA",
@@ -166,7 +148,6 @@
           "store": "Lidl",
           "price": 129.9,
           "unit": "129,90 Kč/kg",
-          "from": "2026-12-07",
           "to": "2026-12-09"
         },
         {
