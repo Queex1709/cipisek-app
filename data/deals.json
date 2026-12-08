@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:16:13+01:00",
+  "updated": "2026-12-08T17:54:42+01:00",
   "source": "Kupi.cz",
   "note": "Orientační ceny z letáků. Platnost a cenu vždy ověř v obchodě.",
   "cats": [
@@ -9,6 +9,27 @@
       "emoji": "🍗",
       "q": "kuřecí maso",
       "items": [
+        {
+          "name": "Kuřecí mleté maso Tesco",
+          "pack": "0,5 kg",
+          "store": "Tesco",
+          "price": 69.9,
+          "was": 89.9,
+          "unit": "139,80 Kč/kg",
+          "from": "2026-12-09",
+          "to": "2026-12-15",
+          "club": true
+        },
+        {
+          "name": "Štěpánovské kuřecí mleté maso Rabbit",
+          "pack": "0,5 kg",
+          "store": "Globus",
+          "price": 69.9,
+          "was": 92.9,
+          "unit": "139,80 Kč/kg",
+          "from": "2026-12-09",
+          "to": "2026-12-15"
+        },
         {
           "name": "Kuřecí medailonky Dobré maso",
           "pack": "0,5 kg",
@@ -35,6 +56,16 @@
       "q": "krůtí maso",
       "items": [
         {
+          "name": "Krůtí mělněné maso K-Purland",
+          "pack": "0,5 kg",
+          "store": "Kaufland",
+          "price": 79.9,
+          "was": 124.9,
+          "unit": "159,80 Kč/kg",
+          "from": "2026-12-09",
+          "to": "2026-12-15"
+        },
+        {
           "name": "Krůtí mleté maso Tesco",
           "pack": "0,5 kg",
           "store": "Tesco",
@@ -52,6 +83,17 @@
       "emoji": "🥩",
       "q": "hovězí maso",
       "items": [
+        {
+          "name": "Hovězí mleté maso Tesco",
+          "pack": "0,5 kg",
+          "store": "Tesco",
+          "price": 89.9,
+          "was": 145.61,
+          "unit": "179,80 Kč/kg",
+          "from": "2026-12-09",
+          "to": "2026-12-15",
+          "club": true
+        },
         {
           "name": "Hovězí mleté maso",
           "pack": "0,7 kg",
@@ -86,7 +128,8 @@
           "price": 119.9,
           "was": 128.99,
           "unit": "299,75 Kč/kg",
-          "to": "2026-12-08"
+          "from": "2026-12-09",
+          "to": "2026-12-15"
         },
         {
           "name": "Hovězí zadní Dobré maso",
@@ -113,6 +156,16 @@
       "emoji": "🐖",
       "q": "vepřové maso",
       "items": [
+        {
+          "name": "Maso mleté vepřové K-Mistři od Fochu z Modletic",
+          "pack": "1 kg",
+          "store": "Kaufland",
+          "price": 89.9,
+          "was": 158.49,
+          "unit": "89,90 Kč/kg",
+          "from": "2026-12-09",
+          "to": "2026-12-15"
+        },
         {
           "name": "Maso mleté vepřové",
           "pack": "1 kg",
