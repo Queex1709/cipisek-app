@@ -12,3 +12,17 @@ export function applyCompat(s) {
 addEventListener('touchstart', () => {
   if (document.body.classList.contains('noscroll') && !document.querySelector('.sheet-back')) document.body.classList.remove('noscroll');
 }, { passive: true });
+
+/* Chrome v režimu „Verze pro počítač“ ukáže stránku jako 980 px širokou – aplikace pak vypadá zmenšená uprostřed. Upozorníme na to. */
+export function checkDesktopMode() {
+  try {
+    const small = Math.min(screen.width, screen.height) < 700;
+    const touch = navigator.maxTouchPoints > 0 && matchMedia('(pointer: coarse)').matches;
+    if (!(small && touch && window.innerWidth >= 900) || sessionStorage.getItem('deskWarn')) return;
+    const bar = document.createElement('div');
+    bar.className = 'desk-warn';
+    bar.innerHTML = '<b>Aplikace je zmenšená.</b> V Chromu máš nejspíš zapnutou „Verze pro počítač“. Otevři Chrome → ⋮ → odškrtni „Verze pro počítač“ a aplikaci znovu otevři. <button type="button">Rozumím</button>';
+    bar.querySelector('button').onclick = () => { bar.remove(); try { sessionStorage.setItem('deskWarn', '1'); } catch { /* nic */ } };
+    document.body.append(bar);
+  } catch { /* nic */ }
+}

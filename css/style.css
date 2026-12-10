@@ -738,3 +738,6 @@ html, body { overflow-x: clip; }
 
 .lb-stage video { max-width: 100%; max-height: 100%; background: #000; }
 .lb-stage video[hidden] { display: none; }
+
+.desk-warn { position: fixed; left: 0; right: 0; top: 0; z-index: 90; padding: 14px 20px; background: #7a4a00; color: #fff; font-size: 22px; line-height: 1.35; }
+.desk-warn button { display: block; margin-top: 10px; padding: 10px 18px; border: 0; border-radius: 12px; font: inherit; font-weight: 700; background: #fff; color: #5a3500; }
