@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:53:01+01:00",
+  "updated": "2026-12-13T21:04:30+01:00",
   "source": "Kupi.cz",
   "note": "Orientační ceny z letáků. Platnost a cenu vždy ověř v obchodě.",
   "cats": [
@@ -61,6 +61,16 @@
           "was": 124.9,
           "unit": "159,80 Kč/kg",
           "to": "2026-12-15"
+        },
+        {
+          "name": "Krůtí prsní řízky Dobré maso",
+          "pack": "0,4 kg",
+          "store": "Penny Market",
+          "price": 99.9,
+          "was": 119.9,
+          "unit": "249,75 Kč/kg",
+          "from": "2026-12-16",
+          "to": "2026-12-20"
         }
       ]
     },
@@ -157,6 +167,16 @@
           "was": 158.49,
           "unit": "89,90 Kč/kg",
           "to": "2026-12-15"
+        },
+        {
+          "name": "Řízky vepřové z kýty Dobré maso",
+          "pack": "0,6 kg",
+          "store": "Penny Market",
+          "price": 84.9,
+          "was": 110.9,
+          "unit": "141,50 Kč/kg",
+          "from": "2026-12-16",
+          "to": "2026-12-20"
         },
         {
           "name": "Maso vepřové od sedláka Švéda",
