@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:47:05+01:00",
+  "updated": "2026-12-18T12:28:12+01:00",
   "source": "Kupi.cz",
   "note": "Orientační ceny z letáků. Platnost a cenu vždy ověř v obchodě.",
   "cats": [
@@ -70,7 +70,8 @@
           "price": 99.9,
           "was": 119.9,
           "unit": "249,75 Kč/kg",
-          "to": "2026-12-20"
+          "from": "2026-12-21",
+          "to": "2026-12-23"
         },
         {
           "name": "Krůtí maso na čínu Prominent",
