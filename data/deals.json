@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:29:07+01:00",
+  "updated": "2026-12-25T13:24:06+01:00",
   "source": "Kupi.cz",
   "note": "Orientační ceny z letáků. Platnost a cenu vždy ověř v obchodě.",
   "cats": [
@@ -54,23 +54,12 @@
       "q": "krůtí maso",
       "items": [
         {
-          "name": "Krůtí mleté maso Tesco",
+          "name": "Krůtí maso na čínu Prominent",
           "pack": "0,5 kg",
-          "store": "Tesco",
-          "price": 89.9,
-          "was": 132.4,
-          "unit": "179,80 Kč/kg",
-          "to": "2026-12-24",
-          "club": true
-        },
-        {
-          "name": "Krůtí prsní řízky Dobré maso",
-          "pack": "0,4 kg",
-          "store": "Penny Market",
-          "price": 99.9,
-          "was": 119.9,
-          "unit": "249,75 Kč/kg",
-          "to": "2026-12-23"
+          "store": "Košík.cz",
+          "price": 139.9,
+          "unit": "279,80 Kč/kg",
+          "to": "2026-12-29"
         }
       ]
     },
@@ -80,23 +69,6 @@
       "emoji": "🥩",
       "q": "hovězí maso",
       "items": [
-        {
-          "name": "Hovězí maso na svíčkovou špikované slaninou Globus",
-          "pack": "1 kg",
-          "store": "Globus",
-          "price": 279.0,
-          "unit": "279,00 Kč/kg",
-          "to": "2026-12-24"
-        },
-        {
-          "name": "Hovězí maso na guláš Vocílka",
-          "pack": "0,4 kg",
-          "store": "BILLA",
-          "price": 119.9,
-          "was": 128.99,
-          "unit": "299,75 Kč/kg",
-          "to": "2026-12-24"
-        },
         {
           "name": "Mělněné hovězí maso Vocílka",
           "pack": "0,3 kg",
@@ -114,24 +86,6 @@
       "q": "vepřové maso",
       "items": [
         {
-          "name": "Maso mělněné vepřové",
-          "pack": "0,5 kg",
-          "store": "BILLA",
-          "price": 39.9,
-          "was": 79.9,
-          "unit": "79,80 Kč/kg",
-          "to": "2026-12-24"
-        },
-        {
-          "name": "Maso mleté vepřové",
-          "pack": "1 kg",
-          "store": "Lidl",
-          "price": 89.9,
-          "was": 164.0,
-          "unit": "89,90 Kč/kg",
-          "to": "2026-12-24"
-        },
-        {
           "name": "Maso mleté vepřové",
           "pack": "1 kg",
           "store": "JIP CC Cash & Carry",
@@ -141,22 +95,11 @@
           "to": "2026-12-29"
         },
         {
-          "name": "Maso mleté vepřové z plece Tesco",
+          "name": "Vepřové maso na guláš Gurmet",
           "pack": "0,5 kg",
-          "store": "Tesco",
-          "price": 59.9,
-          "was": 92.65,
-          "unit": "119,80 Kč/kg",
-          "to": "2026-12-24",
-          "club": true
-        },
-        {
-          "name": "Vepřové mleté maso Globus",
-          "pack": "1 kg",
-          "store": "Globus",
-          "price": 129.0,
-          "unit": "129,00 Kč/kg",
-          "to": "2026-12-24"
+          "store": "Košík.cz",
+          "price": 79.9,
+          "unit": "159,80 Kč/kg"
         },
         {
           "name": "Maso vepřové od sedláka Švéda",
