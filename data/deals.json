@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:34:31+01:00",
+  "updated": "2026-12-29T14:43:43+01:00",
   "source": "Kupi.cz",
   "note": "Orientační ceny z letáků. Platnost a cenu vždy ověř v obchodě.",
   "cats": [
@@ -88,6 +88,16 @@
           "to": "2026-12-31"
         },
         {
+          "name": "Hovězí sekané maso Dobré Maso",
+          "pack": "0,5 kg",
+          "store": "Penny Market",
+          "price": 99.9,
+          "was": 129.9,
+          "unit": "199,80 Kč/kg",
+          "from": "2027-01-04",
+          "to": "2027-01-05"
+        },
+        {
           "name": "Hovězí maso na guláš Tesco",
           "pack": "0,4 kg",
           "store": "Tesco",
@@ -129,6 +139,16 @@
           "price": 59.9,
           "was": 77.62,
           "unit": "119,80 Kč/kg",
+          "to": "2027-01-05"
+        },
+        {
+          "name": "Maso na guláš vepřové Dobré maso",
+          "pack": "0,6 kg",
+          "store": "Penny Market",
+          "price": 79.9,
+          "was": 95.9,
+          "unit": "133,17 Kč/kg",
+          "from": "2027-01-02",
           "to": "2027-01-05"
         },
         {
