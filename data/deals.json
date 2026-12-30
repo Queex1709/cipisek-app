@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:43:43+01:00",
+  "updated": "2026-12-30T13:57:38+01:00",
   "source": "Kupi.cz",
   "note": "Orientační ceny z letáků. Platnost a cenu vždy ověř v obchodě.",
   "cats": [
@@ -123,15 +123,6 @@
       "emoji": "🐖",
       "q": "vepřové maso",
       "items": [
-        {
-          "name": "Maso mleté vepřové",
-          "pack": "1 kg",
-          "store": "JIP CC Cash & Carry",
-          "price": 91.9,
-          "was": 164.0,
-          "unit": "91,90 Kč/kg",
-          "to": "2026-12-29"
-        },
         {
           "name": "Maso mleté vepřové K-Mistři od Fochu z Modletic",
           "pack": "0,5 kg",
